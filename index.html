@@ -47,6 +47,36 @@
       <p id="empty-state" class="empty-state">目前還沒有任務，新增一件開始吧！</p>
     </section>
 
+    <section class="timer-card" aria-labelledby="timer-title">
+      <div class="timer-heading">
+        <div>
+          <p class="eyebrow">FOCUS SESSION</p>
+          <h2 id="timer-title">番茄鐘</h2>
+        </div>
+        <label class="test-mode-control" for="test-mode">
+          <input id="test-mode" type="checkbox">
+          <span>10 秒測試模式</span>
+        </label>
+      </div>
+
+      <label class="focus-label" for="focus-task">專注目標</label>
+      <select id="focus-task" class="focus-select" aria-describedby="focus-hint">
+        <option value="">請選擇一項未完成任務</option>
+      </select>
+      <p id="focus-hint" class="timer-hint">預設專注時間為 25 分鐘。開始或暫停期間會鎖定目標與模式。</p>
+
+      <div class="timer-display" role="timer" aria-label="剩餘時間">
+        <span id="timer-countdown">25:00</span>
+      </div>
+      <p id="timer-status" class="timer-status" role="status" aria-live="polite">尚未開始</p>
+
+      <div class="timer-actions">
+        <button id="timer-start" class="timer-button primary-button" type="button" disabled>開始專注</button>
+        <button id="timer-pause" class="timer-button secondary-button" type="button" disabled>暫停</button>
+        <button id="timer-reset" class="timer-button secondary-button" type="button" disabled>重設</button>
+      </div>
+    </section>
+
     <footer class="page-footer">先完成一小步，也是在前進。</footer>
   </main>
 </body>
